@@ -1,3 +1,1 @@
-# Umgezogen / moved
-
-https://rackel-robotics.github.io/
+Rackel ist umgezogen: https://rackel-robotics.de/
